@@ -1,0 +1,5 @@
+{
+  "name": "CPP AIDE Builder",
+  "description": "A powerful AI-driven generator for C++ applications tailored for AIDE and mobile development environments. Instantly generate project structures, C++ source code, and build files from natural language prompts.",
+  "requestFramePermissions": []
+}
